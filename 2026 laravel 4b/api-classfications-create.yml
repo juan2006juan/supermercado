@@ -1,0 +1,24 @@
+info:
+  name: api-classfications-create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8000/api/classifications
+  body:
+    type: json
+    data: |-
+      {
+        "name": "video juegos 2",
+        "color_badge": "#123456",
+        "description": "esta clasificación corresponde a todos los  productos de linea blanca",
+        "is_active": true
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

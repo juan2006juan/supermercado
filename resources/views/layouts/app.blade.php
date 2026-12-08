@@ -22,6 +22,11 @@
             font-family: 'Plus Jakarta Sans', sans-serif;
         }
     </style>
+    <!-- Iconos de Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Iconos de FontAwesome (por si usas estos) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
 <body class="bg-light d-flex flex-column min-vh-100">
